@@ -4531,9 +4531,9 @@ tinyrainbow@^3.1.1, tinyrainbow@^3.2.0:
   integrity sha512-LgO3D9yZJjApUiuUfl9iFAwrtaX4+lok3wJIqttGoKCHlWUqHqbQpnxCf82L8FjgKsh4iGo78hqJwgL8F6To2A==
 
 tldts-core@^7.5.5:
-  version "7.5.5"
-  resolved "https://registry.yarnpkg.com/tldts-core/-/tldts-core-7.5.5.tgz#9d4645d34b58699744122012c252abcff3645dc6"
-  integrity sha512-rEJz/8cJFY/bdF354gl14yxavbrIbvM+FcbkYVQ6CSCMQTJdUFUIm39TTWSiGPvcpQh7/F6qHrD3SkwwdgtDCw==
+  version "7.6.3"
+  resolved "https://registry.yarnpkg.com/tldts-core/-/tldts-core-7.6.3.tgz#e41b918f375450330a9cfb8abcc54a3f61ce6f7d"
+  integrity sha512-HjQiEhyxofqR2GM1cOp8CSwMYoKpmz/guhmZniTUayo7W/8d6uXebMelNanMFwRz0jKcMIprTzQDLuPdDyTBNA==
 
 tldts@^7.0.5:
   version "7.5.5"
