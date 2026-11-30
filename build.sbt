@@ -7,7 +7,7 @@ import scala.sys.process.Process
 import complete.DefaultParsers._
 
 val password4jVersion = "1.8.4"
-val sttpVersion = "4.1.3"
+val sttpVersion = "4.1.4"
 val tapirVersion = "1.14.1"
 val oxVersion = "1.1.1"
 val otelVersion = "1.68.0"
