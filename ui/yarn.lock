@@ -4520,17 +4520,17 @@ tinyrainbow@^3.1.1, tinyrainbow@^3.2.0:
   resolved "https://registry.yarnpkg.com/tinyrainbow/-/tinyrainbow-3.2.0.tgz#f62df4fda24415b353c08b9c38934b4b13877655"
   integrity sha512-LgO3D9yZJjApUiuUfl9iFAwrtaX4+lok3wJIqttGoKCHlWUqHqbQpnxCf82L8FjgKsh4iGo78hqJwgL8F6To2A==
 
-tldts-core@^7.5.5:
+tldts-core@^7.6.3:
   version "7.6.3"
   resolved "https://registry.yarnpkg.com/tldts-core/-/tldts-core-7.6.3.tgz#e41b918f375450330a9cfb8abcc54a3f61ce6f7d"
   integrity sha512-HjQiEhyxofqR2GM1cOp8CSwMYoKpmz/guhmZniTUayo7W/8d6uXebMelNanMFwRz0jKcMIprTzQDLuPdDyTBNA==
 
 tldts@^7.0.5:
-  version "7.5.5"
-  resolved "https://registry.yarnpkg.com/tldts/-/tldts-7.5.5.tgz#12c63610ca3ee6d7a60b72667c1b7c570aef367c"
-  integrity sha512-Hy6IImaWALzJOgCIss4gIFi4G0M9lqk95pFKCUVxQPZw+biZ1Pv6f28JpYgahpJB+BufA0HYsIU/aP/WIx3KRg==
+  version "7.6.3"
+  resolved "https://registry.yarnpkg.com/tldts/-/tldts-7.6.3.tgz#8c6d22e739070d26c856ca8e363b8eb509eab471"
+  integrity sha512-x/ocO0PagQVYQHoAk19SsR9j/ylnRLU82sugMUl9eGdHGHgw46NLzopvcYDUCW/kgVFwJe/syU9dMjbrS2e5cQ==
   dependencies:
-    tldts-core "^7.5.5"
+    tldts-core "^7.6.3"
 
 to-regex-range@^5.0.1:
   version "5.0.1"
