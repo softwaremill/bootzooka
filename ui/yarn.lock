@@ -1462,10 +1462,10 @@
     estree-walker "^3.0.3"
     magic-string "^1.2.3"
 
-"@vitest/pretty-format@5.1.1":
-  version "5.1.1"
-  resolved "https://registry.yarnpkg.com/@vitest/pretty-format/-/pretty-format-5.1.1.tgz#8b957ff078e43af0038cd0be8ccca7d2903eff72"
-  integrity sha512-25VrNCa2fxNyRv7VTtYBjJnC7hQkAzDLuSWJb8kHJATfCPe+5YPferPPDrSO7pcxik4+cBo4IXS2H7rf4OOXgg==
+"@vitest/pretty-format@5.1.2":
+  version "5.1.2"
+  resolved "https://registry.yarnpkg.com/@vitest/pretty-format/-/pretty-format-5.1.2.tgz#8b1ac0109272db123bf51db274c1741abd4fc72f"
+  integrity sha512-aaeiHM63x1qrqbna6ojDhSc4IVZ7oTLPlpeqkkt2YwHTMo/uM6FhcCJiCeW75yFgn9i6yrUcIdZSRFv0YjqxTg==
   dependencies:
     tinyrainbow "^3.2.0"
 
@@ -1474,24 +1474,24 @@
   resolved "https://registry.yarnpkg.com/@vitest/spy/-/spy-5.0.0.tgz#4ca353a880fcabae3eabf558126ae8f5542ccbfd"
   integrity sha512-uy+luWBAPw9XfthoHi5AkfHUnuPYEESjl0p/r+meoBnU8bxg5GDQ3Ey8MjcJ6sqahkL4PFyrvfMJJBw7LbU06g==
 
-"@vitest/ui@5.1.1":
-  version "5.1.1"
-  resolved "https://registry.yarnpkg.com/@vitest/ui/-/ui-5.1.1.tgz#8cdea83905628971accbf17770baa427dde08616"
-  integrity sha512-qpNyZ9CAKhBCnWMZSYQMFJzcBvpqb7ssC9NHJUq8haNZkjC4rSMSmKZzMu7IYR1XMqiKOSIAF34FmOQkGP77Mw==
+"@vitest/ui@5.1.2":
+  version "5.1.2"
+  resolved "https://registry.yarnpkg.com/@vitest/ui/-/ui-5.1.2.tgz#114fc10d2ede5b97e602132340d21d0d63c6592d"
+  integrity sha512-BLWlcNBuk8vb8RyJYU3ccizWsCRjB5vcuIKMSLK46ClZOR0d1z6PyyfmJ6bJHgWdJSDHTUjCIncni0Tlp2bkhw==
   dependencies:
-    "@vitest/utils" "5.1.1"
+    "@vitest/utils" "5.1.2"
     fflate "^0.8.3"
     flatted "^3.4.4"
     pathe "^2.0.3"
     sirv "^3.0.2"
     tinyrainbow "^3.2.0"
 
-"@vitest/utils@5.1.1":
-  version "5.1.1"
-  resolved "https://registry.yarnpkg.com/@vitest/utils/-/utils-5.1.1.tgz#08a81933a8290bbfba4e9a7e9dfdb1d67c196472"
-  integrity sha512-CtwJP89ozg9RLHb70HM9jwzHnzZDaLTCovwr313CSRM6IkwNuIcORlZluW0zVNkmjJWBxPRLpvjnX6XhztjS2w==
+"@vitest/utils@5.1.2":
+  version "5.1.2"
+  resolved "https://registry.yarnpkg.com/@vitest/utils/-/utils-5.1.2.tgz#9dcd4e43e97724991047c9a89d71b6e22e0778a7"
+  integrity sha512-SledZ6XVTrtJlEs3ecDbuFWddjmc4QFCs1biOOaLjZGn6EHRwZuTJxgRN8KjHEb6a79XRIEdH9BtbFFXVelQKQ==
   dependencies:
-    "@vitest/pretty-format" "5.1.1"
+    "@vitest/pretty-format" "5.1.2"
     convert-source-map "^2.0.0"
     tinyrainbow "^3.2.0"
 
