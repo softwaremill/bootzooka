@@ -509,9 +509,9 @@
     "@octokit/types" "^18.0.0"
 
 "@octokit/request@^10.0.16":
-  version "10.0.16"
-  resolved "https://registry.yarnpkg.com/@octokit/request/-/request-10.0.16.tgz#b548f8f848ffe4ccf5082142fac096fe7b8222b2"
-  integrity sha512-A0zWGjHzISIb+9ccG8s0dq7LKO5zVpJLRICjgUb+sJxEWqn8RUHB1rD3AE51+PECvXHIxqZ1VVvs4fHTSD9nUQ==
+  version "10.0.19"
+  resolved "https://registry.yarnpkg.com/@octokit/request/-/request-10.0.19.tgz#33ae771d41e6a21bb5dadb02340fb103821d43fb"
+  integrity sha512-FgcDrtnG33ZF4STrBzO6DLfoy5RhqZAiWdfpZRojiEd8O8UU+FqCWQ/7ucUDEXYnKsBk/70R3D8hFkqR2x6lRg==
   dependencies:
     "@octokit/endpoint" "^11.0.5"
     "@octokit/request-error" "^7.1.2"
