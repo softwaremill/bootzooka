@@ -86,7 +86,7 @@
     "@babel/helper-validator-identifier" "^7.29.17"
     "@babel/traverse" "^7.29.17"
 
-"@babel/helper-string-parser@^7.29.15", "@babel/helper-string-parser@^7.29.17":
+"@babel/helper-string-parser@^7.29.17":
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/helper-string-parser/-/helper-string-parser-7.29.17.tgz#40e970a3a3572455bb176a51fe27f2deb5c34b8f"
   integrity sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==
@@ -143,15 +143,7 @@
     "@babel/types" "^7.29.17"
     debug "^4.3.1"
 
-"@babel/types@^7.29.15", "@babel/types@^7.29.7":
-  version "7.29.15"
-  resolved "https://registry.yarnpkg.com/@babel/types/-/types-7.29.15.tgz#92f0fa3501405b132ac7a5acd064052e8a455f09"
-  integrity sha512-/XKpKDakL//LZ66bq1XsZOswuqeI5MZqPLDu18o3XdkU1fNJ7bdPtzgnc4ZNS+bBGHV0FJG8jjb8SwcC3nNVQQ==
-  dependencies:
-    "@babel/helper-string-parser" "^7.29.15"
-    "@babel/helper-validator-identifier" "^7.29.7"
-
-"@babel/types@^7.29.17":
+"@babel/types@^7.29.15", "@babel/types@^7.29.17", "@babel/types@^7.29.7":
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/types/-/types-7.29.17.tgz#b3b9489d437876ae8147ddaec07a3866c9cd1d35"
   integrity sha512-kzo3lZUbI0gARA4QvhmOTH/aws2SrZ880ECQRIjPPSrdfBM0bZCkj1U7UN2fB0GNeXayqCiLVXa2+1jAhn377Q==
