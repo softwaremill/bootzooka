@@ -61,7 +61,7 @@
     "@vitest/coverage-v8": "^5.0.0",
     "@vitest/ui": "5.1.2",
     "chokidar-cli": "^3.0.0",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "eslint": "^9.39.2",
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-prettier": "^5.5.7",
