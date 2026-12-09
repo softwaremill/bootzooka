@@ -151,9 +151,9 @@
     debug "^4.3.1"
 
 "@babel/types@^7.29.15", "@babel/types@^7.29.17", "@babel/types@^7.29.7":
-  version "7.29.17"
-  resolved "https://registry.yarnpkg.com/@babel/types/-/types-7.29.17.tgz#b3b9489d437876ae8147ddaec07a3866c9cd1d35"
-  integrity sha512-kzo3lZUbI0gARA4QvhmOTH/aws2SrZ880ECQRIjPPSrdfBM0bZCkj1U7UN2fB0GNeXayqCiLVXa2+1jAhn377Q==
+  version "7.29.18"
+  resolved "https://registry.yarnpkg.com/@babel/types/-/types-7.29.18.tgz#a00bedd2847e7daa2ad3195b43bd7bbccc3313e2"
+  integrity sha512-mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg==
   dependencies:
     "@babel/helper-string-parser" "^7.29.17"
     "@babel/helper-validator-identifier" "^7.29.17"
