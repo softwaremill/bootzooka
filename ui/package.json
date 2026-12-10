@@ -27,7 +27,7 @@
     "@radix-ui/react-label": "^2.1.19",
     "@radix-ui/react-navigation-menu": "^1.4.3",
     "@radix-ui/react-slot": "^1.5.2",
-    "@radix-ui/react-tooltip": "^1.4.2",
+    "@radix-ui/react-tooltip": "^1.4.3",
     "@tailwindcss/vite": "^4.3.5",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
