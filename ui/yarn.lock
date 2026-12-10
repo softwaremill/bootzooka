@@ -1204,17 +1204,17 @@
     "@tailwindcss/oxide" "4.3.5"
     tailwindcss "4.3.5"
 
-"@tanstack/query-core@5.108.5":
-  version "5.108.5"
-  resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.5.tgz#24deb311c81eb36f6214a0b9f73be451d4685907"
-  integrity sha512-jdRxvdXnM+BnmwRtKUjeSeML/Tqi/Nwe4tzMe9OtnQAZNGDe3fi2W2OeC3Tj1v77o5BtOEJQgjMKXVz+OOxKFQ==
+"@tanstack/query-core@5.108.6":
+  version "5.108.6"
+  resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.6.tgz#69c91eb2eafc6def4a250e3a36fe2e0caff488c0"
+  integrity sha512-HvF8gQzWHTd3rSQcY/0wa11qeeCXSd5AOiqzJGiE6tSnA81Y61/aEgt9j94FcBPscMNof+ViDnWPBCOOrxW2fw==
 
-"@tanstack/react-query@^5.108.5":
-  version "5.108.5"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.108.5.tgz#8e69526cb26f4b810e08a1fb7a4ab11388ddf166"
-  integrity sha512-LdEDnALG7eaWKJ0qkkdU9RsT7DCsy4p4yepOsGbXETfiwI/mXQej3kwuFBQNDN5iJSC8gpmJB+JBI7nhCPooeg==
+"@tanstack/react-query@^5.108.6":
+  version "5.108.6"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.108.6.tgz#a4d19904ee49696650973ba3deabfa7f6b042346"
+  integrity sha512-kPEd8Vx2KoF80G7PhIdTJ3FHGGLtg9lUgIH4E92HlxCCIit8sa3GuKejEo4V2jezU7ebv3rmRuKMinAYXz+jPA==
   dependencies:
-    "@tanstack/query-core" "5.108.5"
+    "@tanstack/query-core" "5.108.6"
 
 "@testing-library/dom@^10.4.2":
   version "10.4.2"

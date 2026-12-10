@@ -31,7 +31,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "@tanstack/react-query": "^5.108.5",
+    "@tanstack/react-query": "^5.108.6",
     "@uidotdev/usehooks": "^2.4.1",
     "immer": "^11.2.14",
     "lucide-react": "^1.88.0",
