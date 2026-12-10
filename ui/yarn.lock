@@ -679,12 +679,12 @@
   dependencies:
     "@radix-ui/react-use-layout-effect" "1.1.5"
 
-"@radix-ui/react-label@^2.1.18":
-  version "2.1.18"
-  resolved "https://registry.yarnpkg.com/@radix-ui/react-label/-/react-label-2.1.18.tgz#7d0540592a8fa0f625e984525753ac50eaf2301a"
-  integrity sha512-7b1yJjaGJ3qk0ifN6ZtmE2FP+26pS4wVoX0DyObfDlrXDOYa4KYLtffrKT0GDdp0JCFdkT9qqQHCVp8gey4Kdg==
+"@radix-ui/react-label@^2.1.19":
+  version "2.1.19"
+  resolved "https://registry.yarnpkg.com/@radix-ui/react-label/-/react-label-2.1.19.tgz#80f94880cec5cfc53bfa515737480f9d5403f278"
+  integrity sha512-MwZNvS4HlZ4DZS9rPf4QGhwdSw2LATFy/KUcLLDSt2xkGdoIq99F9AjYSnSCaaG9xD7esP63u3e3Ee1OQ9KeyQ==
   dependencies:
-    "@radix-ui/react-primitive" "2.2.1"
+    "@radix-ui/react-primitive" "2.2.2"
 
 "@radix-ui/react-menu@2.2.2":
   version "2.2.2"
@@ -768,6 +768,13 @@
   dependencies:
     "@radix-ui/react-slot" "1.5.1"
 
+"@radix-ui/react-primitive@2.2.2":
+  version "2.2.2"
+  resolved "https://registry.yarnpkg.com/@radix-ui/react-primitive/-/react-primitive-2.2.2.tgz#b02bc1b15a34f7af95bbe899eda8671f974cf866"
+  integrity sha512-cSlHfZXwJXqhY1PuZaJ6zWr9jHKyPhJS4BFSa8NCb4DIQ2pYnRE/WZvJs2ujPadvo+wX64GjxoabkV3OCktsbg==
+  dependencies:
+    "@radix-ui/react-slot" "1.5.2"
+
 "@radix-ui/react-roving-focus@1.2.2":
   version "1.2.2"
   resolved "https://registry.yarnpkg.com/@radix-ui/react-roving-focus/-/react-roving-focus-1.2.2.tgz#ef618ae80fac84de88b8beb41d5af0c1c6c0302c"
@@ -791,6 +798,14 @@
   integrity sha512-En8Iba9ZpqaeYN/hNL9+KyuadNCfwTxwfuubEAuQd+F9/UA4SLegTKuPkLB39CreRdH9OqtBsduzb2R4TcMx7Q==
   dependencies:
     "@radix-ui/react-compose-refs" "1.1.6"
+
+"@radix-ui/react-slot@1.5.2":
+  version "1.5.2"
+  resolved "https://registry.yarnpkg.com/@radix-ui/react-slot/-/react-slot-1.5.2.tgz#b9e1931b821d659eb212d721b1539f04061fa549"
+  integrity sha512-gBL7E+q9hMP/LxZSvBmyqrMhH+vc+GlDoRBfXLtUp2epYm3Tg55GKiYdEMlMzlVYJuw9KZIf0ywhyHXGg3h5/w==
+  dependencies:
+    "@radix-ui/react-compose-refs" "1.1.6"
+    "@radix-ui/utils" "0.0.4"
 
 "@radix-ui/react-tooltip@^1.4.2":
   version "1.4.2"
@@ -876,6 +891,11 @@
   version "1.1.4"
   resolved "https://registry.yarnpkg.com/@radix-ui/rect/-/rect-1.1.4.tgz#6d593899034974bb74ff347322eea758eabfbc1a"
   integrity sha512-1VHE+ydUhKgZZWzIi1cymaFyHNXDq4RKm3/0RFtXlUEp0m0V3M7bZohM4hQNk9EsybFJZRB0yj0q6zaD6x7u/A==
+
+"@radix-ui/utils@0.0.4":
+  version "0.0.4"
+  resolved "https://registry.yarnpkg.com/@radix-ui/utils/-/utils-0.0.4.tgz#a82b77d37be7a91c7c4abd569938c0363d700a45"
+  integrity sha512-7HQ7oiaZAZqdJ5BHBNDW2Zv2lT7HA92I09Eb1bEgMEuQznLJYj8uSZobs+QLDzibFSQBfa9qN2/wFHUPq95HxQ==
 
 "@remix-run/route-pattern@^0.22.1":
   version "0.22.1"
