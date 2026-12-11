@@ -711,12 +711,12 @@
   dependencies:
     "@radix-ui/react-use-layout-effect" "1.1.6"
 
-"@radix-ui/react-label@^2.1.19":
-  version "2.1.19"
-  resolved "https://registry.yarnpkg.com/@radix-ui/react-label/-/react-label-2.1.19.tgz#80f94880cec5cfc53bfa515737480f9d5403f278"
-  integrity sha512-MwZNvS4HlZ4DZS9rPf4QGhwdSw2LATFy/KUcLLDSt2xkGdoIq99F9AjYSnSCaaG9xD7esP63u3e3Ee1OQ9KeyQ==
+"@radix-ui/react-label@^2.1.20":
+  version "2.1.20"
+  resolved "https://registry.yarnpkg.com/@radix-ui/react-label/-/react-label-2.1.20.tgz#0d7a727f2eae93c420393bdcddd82b8f096e9503"
+  integrity sha512-JuGDG4uVRqPUiiQ0koRjd2+QMxlBR/gYU69y6uEhL6Ec0XjzJVuF/Gpu1/aYzjoxkvPmQ7cUy5Y4UEb/FpQ2ZA==
   dependencies:
-    "@radix-ui/react-primitive" "2.2.2"
+    "@radix-ui/react-primitive" "2.2.3"
 
 "@radix-ui/react-menu@2.2.3":
   version "2.2.3"
