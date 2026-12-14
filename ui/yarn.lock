@@ -110,9 +110,9 @@
     "@babel/types" "^7.29.18"
 
 "@babel/parser@^7.24.4", "@babel/parser@^7.29.17", "@babel/parser@^7.29.18", "@babel/parser@^7.29.7":
-  version "7.29.18"
-  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.18.tgz#206f34b823f2fe4f4d4b14bd4e65690bf76e44fb"
-  integrity sha512-4FReFlhYgNWMP0TtJaRKdaaARKakI6Gy6j47eOX5fEqVDO3UyftaxM9vHWvGLgWcX88sYJ8w+3ofHuBTrrpXDA==
+  version "7.29.19"
+  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.19.tgz#f30ac9cadcf53d9162953adebd75fe758b7cbdde"
+  integrity sha512-zLFoY8ICIT25yZLAN+y6TwE6B2tCqS0N68EKlsIIaF+7l2uYt10aytozcrz8rd3NIyYSJmDPw1cGmsHj0ePprg==
   dependencies:
     "@babel/types" "^7.29.18"
 
