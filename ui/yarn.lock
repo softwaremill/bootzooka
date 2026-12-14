@@ -3617,9 +3617,9 @@ obug@^2.1.4:
   integrity sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q==
 
 openapi3-ts@^4.4.0, openapi3-ts@^4.6.1:
-  version "4.6.2"
-  resolved "https://registry.yarnpkg.com/openapi3-ts/-/openapi3-ts-4.6.2.tgz#3352ef6f2e2783d322da970825686355d75a9f1b"
-  integrity sha512-gyyil3DweqhXiEhTqtAs9wwRLfWHmetwhI4kmM5Rn0d6gtmK863Ki7qqbQnp9+Wwlqoe3B1LFWj7kMp5ctE4rQ==
+  version "4.6.3"
+  resolved "https://registry.yarnpkg.com/openapi3-ts/-/openapi3-ts-4.6.3.tgz#4357284644356107d2bee9cf819f47d0de31bb97"
+  integrity sha512-3KUUWpzGY/SAZ3zejYxP/0wz3gR14MW6m4jDTrNup9/AjnpcQ2MLwa9pcfNx/LXrkZBJYDqVF7reSxmuPfsjKw==
   dependencies:
     yaml "^2.9.1"
 
