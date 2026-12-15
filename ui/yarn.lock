@@ -42,18 +42,7 @@
     json5 "^2.2.3"
     semver "^6.3.1"
 
-"@babel/generator@^7.29.17":
-  version "7.29.19"
-  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.19.tgz#baca2dc548342dede0e61841194adb2af3c7fb37"
-  integrity sha512-P2hbWVD3zUH/mqEj1AfNmyVcyWsSlTP1UyEIY9rd1fGjtapJR07DHIOvAGvDsgownmx/TUGK47MB1hbl3hIf7g==
-  dependencies:
-    "@babel/parser" "^7.29.19"
-    "@babel/types" "^7.29.18"
-    "@jridgewell/gen-mapping" "^0.3.12"
-    "@jridgewell/trace-mapping" "^0.3.28"
-    jsesc "^3.0.2"
-
-"@babel/generator@^7.29.19":
+"@babel/generator@^7.29.17", "@babel/generator@^7.29.19":
   version "7.29.19"
   resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.19.tgz#baca2dc548342dede0e61841194adb2af3c7fb37"
   integrity sha512-P2hbWVD3zUH/mqEj1AfNmyVcyWsSlTP1UyEIY9rd1fGjtapJR07DHIOvAGvDsgownmx/TUGK47MB1hbl3hIf7g==
@@ -121,13 +110,6 @@
     "@babel/types" "^7.29.18"
 
 "@babel/parser@^7.24.4", "@babel/parser@^7.29.17", "@babel/parser@^7.29.18", "@babel/parser@^7.29.19", "@babel/parser@^7.29.7":
-  version "7.29.19"
-  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.19.tgz#f30ac9cadcf53d9162953adebd75fe758b7cbdde"
-  integrity sha512-zLFoY8ICIT25yZLAN+y6TwE6B2tCqS0N68EKlsIIaF+7l2uYt10aytozcrz8rd3NIyYSJmDPw1cGmsHj0ePprg==
-  dependencies:
-    "@babel/types" "^7.29.18"
-
-"@babel/parser@^7.29.19":
   version "7.29.19"
   resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.19.tgz#f30ac9cadcf53d9162953adebd75fe758b7cbdde"
   integrity sha512-zLFoY8ICIT25yZLAN+y6TwE6B2tCqS0N68EKlsIIaF+7l2uYt10aytozcrz8rd3NIyYSJmDPw1cGmsHj0ePprg==
@@ -4510,17 +4492,17 @@ tinyrainbow@^3.1.1, tinyrainbow@^3.2.0:
   resolved "https://registry.yarnpkg.com/tinyrainbow/-/tinyrainbow-3.2.1.tgz#96fc4e55c76654019cb47799bd480f89959a2fa7"
   integrity sha512-r3yUlyWK2Y942xGPwo7OOb0Qsb6/XtFfcyZxbCbvHjhg5BsyjbWwaWIrubnOprzT22aJQo5JgC4ChRlg6AscgA==
 
-tldts-core@^7.6.6:
-  version "7.6.6"
-  resolved "https://registry.yarnpkg.com/tldts-core/-/tldts-core-7.6.6.tgz#90bcf0168fe33db45403c580a19ea779b61f5a71"
-  integrity sha512-WcgEuYSUY9eVtmGxUBFaKiTsjagUcZnyJJQMcP8db+s4jVItviIr6xScEoXHYrncORvePkWp+1r2jINTAJ/v4g==
+tldts-core@^7.6.8:
+  version "7.6.8"
+  resolved "https://registry.yarnpkg.com/tldts-core/-/tldts-core-7.6.8.tgz#b1f5f4890d0fd9f68ab25b3c2214d62f2b18e05a"
+  integrity sha512-CChhaCa8RBvOIB7nSEntIWHyh9OBUr0ZrrBEDRhBf8BqCeXqzZcDQMEArtwdMRPrgWNXNMburI7RbkPnrcaKQg==
 
 tldts@^7.0.5:
-  version "7.6.6"
-  resolved "https://registry.yarnpkg.com/tldts/-/tldts-7.6.6.tgz#3c5b891de6950380f7fb0a89f70300436c4cee7d"
-  integrity sha512-adv1gIMp9hXM1LDU2qSVPNvU40sORbc3GFqxN8cyc/dIqEIyOyCrdUu/rTRtnajqbIJtOHcq7To5roZvMymKxw==
+  version "7.6.8"
+  resolved "https://registry.yarnpkg.com/tldts/-/tldts-7.6.8.tgz#db1d00f35355ba57b9b94591d9df38b1ec2901fe"
+  integrity sha512-ThrKz/7EJkhuYCHG89H9uWdrC22NGdmCVe741AiKpOTqVak56tpcx5U6GZGVS91tpOeuyNkrmlbuV5PumPgNdg==
   dependencies:
-    tldts-core "^7.6.6"
+    tldts-core "^7.6.8"
 
 to-regex-range@^5.0.1:
   version "5.0.1"
