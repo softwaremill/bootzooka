@@ -42,18 +42,7 @@
     json5 "^2.2.3"
     semver "^6.3.1"
 
-"@babel/generator@^7.29.20":
-  version "7.29.21"
-  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.21.tgz#bb0eb8fcf0a0c326f3ea09d7d2716fe9c4526ded"
-  integrity sha512-XTvECOgxeSxxAn7QIbxC9yVz/FfQ1V3OTu/KXvPMT3oueG3BOHToGVlvRRt2FYV+dXiecxQ5Cc+MbcbQ8QKaBw==
-  dependencies:
-    "@babel/parser" "^7.29.21"
-    "@babel/types" "^7.29.20"
-    "@jridgewell/gen-mapping" "^0.3.12"
-    "@jridgewell/trace-mapping" "^0.3.28"
-    jsesc "^3.0.2"
-
-"@babel/generator@^7.29.21":
+"@babel/generator@^7.29.20", "@babel/generator@^7.29.21":
   version "7.29.21"
   resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.21.tgz#bb0eb8fcf0a0c326f3ea09d7d2716fe9c4526ded"
   integrity sha512-XTvECOgxeSxxAn7QIbxC9yVz/FfQ1V3OTu/KXvPMT3oueG3BOHToGVlvRRt2FYV+dXiecxQ5Cc+MbcbQ8QKaBw==
@@ -632,6 +621,17 @@
     "@radix-ui/react-slot" "1.5.3"
     "@radix-ui/react-use-layout-effect" "1.1.6"
 
+"@radix-ui/react-collection@1.2.4":
+  version "1.2.4"
+  resolved "https://registry.yarnpkg.com/@radix-ui/react-collection/-/react-collection-1.2.4.tgz#c05cc3918aacf57c92b15b9dbd1b5d0d50b5b035"
+  integrity sha512-bBU82C4p/W2L7+Cvd7oNfphJkEH10+4VrvEUfCdeBUz30uKkSd/H76wfv5+o0433Pgd0LEgU9EBsDGcaLk6ijA==
+  dependencies:
+    "@radix-ui/react-compose-refs" "1.1.7"
+    "@radix-ui/react-context" "1.3.2"
+    "@radix-ui/react-primitive" "2.2.4"
+    "@radix-ui/react-slot" "1.5.4"
+    "@radix-ui/react-use-layout-effect" "1.1.6"
+
 "@radix-ui/react-compose-refs@1.1.7":
   version "1.1.7"
   resolved "https://registry.yarnpkg.com/@radix-ui/react-compose-refs/-/react-compose-refs-1.1.7.tgz#39ad74594792b94350ba113fee2bd04aae55796f"
@@ -749,26 +749,26 @@
     "@radix-ui/utils" "0.0.5"
     react-remove-scroll "^2.7.2"
 
-"@radix-ui/react-navigation-menu@^1.4.4":
-  version "1.4.4"
-  resolved "https://registry.yarnpkg.com/@radix-ui/react-navigation-menu/-/react-navigation-menu-1.4.4.tgz#b49bbe4750a1502523d37605159aa6b3fef0d435"
-  integrity sha512-/Z2uNhYYudbA7uER9137fx9Wz2ipb3V6+f+fLMW324VUtpznvGFBKlhi5EE+cKBsEuZYpwM9YkwABDVoVzo6IQ==
+"@radix-ui/react-navigation-menu@^1.4.6":
+  version "1.4.6"
+  resolved "https://registry.yarnpkg.com/@radix-ui/react-navigation-menu/-/react-navigation-menu-1.4.6.tgz#de4689c3b51ff46ab2be3ec5b9986e260b01f83c"
+  integrity sha512-s92Naq05AV/hy9IGpef9Qng5M9mheHMt5rwPwAEM9cQIW4hxUF5oyVsizLyd2t1WSd/G/uugEiKWuW+uoqu/wg==
   dependencies:
-    "@radix-ui/react-collection" "1.2.3"
+    "@radix-ui/react-collection" "1.2.4"
     "@radix-ui/react-compose-refs" "1.1.7"
     "@radix-ui/react-context" "1.3.2"
     "@radix-ui/react-direction" "1.2.2"
-    "@radix-ui/react-dismissable-layer" "1.2.4"
-    "@radix-ui/react-id" "1.1.6"
-    "@radix-ui/react-presence" "1.1.13"
-    "@radix-ui/react-primitive" "2.2.3"
-    "@radix-ui/react-slot" "1.5.3"
+    "@radix-ui/react-dismissable-layer" "1.2.5"
+    "@radix-ui/react-id" "1.1.7"
+    "@radix-ui/react-presence" "1.1.15"
+    "@radix-ui/react-primitive" "2.2.4"
+    "@radix-ui/react-slot" "1.5.4"
     "@radix-ui/react-use-callback-ref" "1.1.7"
-    "@radix-ui/react-use-controllable-state" "1.3.3"
+    "@radix-ui/react-use-controllable-state" "1.3.4"
     "@radix-ui/react-use-layout-effect" "1.1.6"
     "@radix-ui/react-use-previous" "1.1.6"
-    "@radix-ui/react-visually-hidden" "1.2.16"
-    "@radix-ui/utils" "0.0.5"
+    "@radix-ui/react-visually-hidden" "1.2.17"
+    "@radix-ui/utils" "0.0.6"
 
 "@radix-ui/react-popper@1.4.3":
   version "1.4.3"
@@ -958,13 +958,6 @@
   integrity sha512-m2AI3hhM5egcAyoMFwkOGpgeUGzpdqbrNPo+dSIaY7sB2XL2UzVkkdGCiYMNmFduc1q2sotfZLxvz+b1QHLj0Q==
   dependencies:
     "@radix-ui/react-use-layout-effect" "1.1.6"
-
-"@radix-ui/react-visually-hidden@1.2.16":
-  version "1.2.16"
-  resolved "https://registry.yarnpkg.com/@radix-ui/react-visually-hidden/-/react-visually-hidden-1.2.16.tgz#3b3eb83582b495f83ca29c62202f6ae386aa7fe8"
-  integrity sha512-PHKm/BT45rQgY9w0uCYXO9uny09+ofowxhBUU1h4Kj6IcGfqXH/0Ppb4dVdOvzmJe5Gl7NzrofAsEzaHJVIDhg==
-  dependencies:
-    "@radix-ui/react-primitive" "2.2.3"
 
 "@radix-ui/react-visually-hidden@1.2.17":
   version "1.2.17"
