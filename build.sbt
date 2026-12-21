@@ -8,7 +8,7 @@ import complete.DefaultParsers._
 
 val password4jVersion = "1.8.4"
 val sttpVersion = "4.1.6"
-val tapirVersion = "1.14.3"
+val tapirVersion = "1.14.4"
 val oxVersion = "1.1.3"
 val otelVersion = "1.69.0"
 val otelInstrumentationVersion = "2.17.1-alpha"
