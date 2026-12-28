@@ -312,10 +312,10 @@
   resolved "https://registry.yarnpkg.com/@floating-ui/utils/-/utils-0.2.13.tgz#ddb77625ae341489dbb7ec477889fe340974fbbb"
   integrity sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==
 
-"@hookform/resolvers@^7.0.25":
-  version "7.0.25"
-  resolved "https://registry.yarnpkg.com/@hookform/resolvers/-/resolvers-7.0.25.tgz#d4aaffb8ec4b6514dc3d93f68d984ed11b97cad7"
-  integrity sha512-sC3RennrJRsos764wuWyEV59mgXaiGJHuBJmjqtjT8wEFsdBucNA9LGDzzjM5v61hSD5MfOGrPhuucZ5U53lnA==
+"@hookform/resolvers@^7.0.29":
+  version "7.0.29"
+  resolved "https://registry.yarnpkg.com/@hookform/resolvers/-/resolvers-7.0.29.tgz#a19ac9df9331e4be67199ef3d24e0accd7f5220d"
+  integrity sha512-KEN4TeWiDHMLP/cQpMFgzV5RtR2zbzanbhQJufNsB9Dmp/RlgfEt4Jr6y/T+TpZniV3ovsScsEBzOzhI0VIH7w==
   dependencies:
     "@standard-schema/utils" "^0.3.0"
 
