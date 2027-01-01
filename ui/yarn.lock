@@ -2816,9 +2816,9 @@ http-cache-semantics@^4.2.0:
   integrity sha512-M5t5LlJpS1UHMjvwRQVdFHvPISGeLAxNcrWuJkeGh0KxsqCHZ1O3NXZU/8x7cD0BDcGW8kapxMKTvwlqrNkHkA==
 
 http2-client@^1.2.5:
-  version "1.3.5"
-  resolved "https://registry.yarnpkg.com/http2-client/-/http2-client-1.3.5.tgz#20c9dc909e3cc98284dd20af2432c524086df181"
-  integrity sha512-EC2utToWl4RKfs5zd36Mxq7nzHHBuomZboI0yYL6Y0RmBgT7Sgkq4rQ0ezFTYoIsSs7Tm9SJe+o2FcAg6GBhGA==
+  version "1.4.0"
+  resolved "https://registry.yarnpkg.com/http2-client/-/http2-client-1.4.0.tgz#335fbd75b069584d077755cae87b061e6dd9ca4a"
+  integrity sha512-/ona9o+UvdyxtpObY57s+rOo2tI2hA8WeNX+U1zC89gRXqds6Aa7i5AFUU37wYH6Vn/SQfBQ23OTcI7pRGMyjw==
 
 ignore@^5.2.0:
   version "5.3.2"
